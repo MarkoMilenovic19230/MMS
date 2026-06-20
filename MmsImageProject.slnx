@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MmsImage.Client/MmsImage.Client.csproj" />
+  <Project Path="MmsImage.Core/MmsImage.Core.csproj" />
+  <Project Path="MmsImage.Server/MmsImage.Server.csproj" />
+  <Project Path="MmsImage.Tests/MmsImage.Tests.csproj" />
+</Solution>
